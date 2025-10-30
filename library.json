@@ -42,6 +42,11 @@
       "name": "datalogging and integration of BSEC2x library for Adafruit ESP32 Feather Board",
       "base": "examples/bme68x_demo_sample",
       "files": ["bme68x_demo_sample.ino"]
+    },
+    {
+      "name": "ESP32 Feather 8-channel serial logger",
+      "base": "examples/x8_board_examples/esp32_serial_logger",
+      "files": ["esp32_serial_logger.ino"]
     }
   ]
 }
